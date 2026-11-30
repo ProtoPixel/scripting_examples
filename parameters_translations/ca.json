@@ -1,0 +1,19 @@
+{
+  "ugly_param_name": {
+    "display_name": "Nom del paràmetre amigable"
+  },
+  "a_choice_f": {
+    "values": {
+      "0": "Zero",
+      "1": "Un",
+      "2": "Dos",
+      "3": "Tres",
+      "4": "Quatre",
+      "5": "Cinc",
+      "6": "Sis",
+      "7": "Set",
+      "8": "Vuit",
+      "9": "Nou"
+    }
+  }
+}

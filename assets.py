@@ -1,6 +1,6 @@
 from openframeworks import *
+
 from protopixel import Content
-import numpy as np
 
 content = Content("Assets example Script")
 
@@ -16,7 +16,7 @@ cat_file = content.add_asset("cat.jpeg")
 # - It is equivalent to os.path.join(os.path.dirname(__file__),'cat.jpeg'),
 #   so it allows you to get a valid path for an asset that is relative to
 #   the script, but is easier to write.
-# - It tells ProtoPixel Create about these files, so it can pack them when
+# - It tells ProtoPixel Pixel Mapping Tool about these files, so it can pack them when
 #   exporting a project.
 
 
