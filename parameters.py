@@ -90,6 +90,10 @@ content.add_parameter(
 # If you want to hide this parameter from the user, use the "hidden" option
 content.add_parameter("secret_data", value="mypassword", hidden=True)
 
+# You can add translations for the parameters. This should be a folder with
+# a json file for each language. The name of the file should be the language code
+content.add_translations("parameters_translations")
+
 
 @content.parameter_changed("a_filepath")
 def filepath_changed(newval):

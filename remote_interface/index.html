@@ -19,42 +19,10 @@
 	</style>
 </head>
 <body>
-	<button onclick="sendColor(255,0,0)">red</button>
-	<button onclick="sendColor(0,255,0)">green</button>	
-	<button onclick="sendColor(0,0,255)">blue</button>	
+	<button id="red">red</button>
+	<button id="green">green</button>
+	<button id="blue">blue</button>
 </body>
-<script src="../../libs/pl.js"></script>
-<script type="text/javascript">
-
-	// Keep a reference to the websocket
-	var websocket;
-
-	// This function gets executed every time the the user hits one of the buttons.
-	function sendColor(r,g,b) {
-		websocket.plsend({r:r, g:g, b:b})
-	}
-
-	//Requesting a websocket channel for the current content.
-	PL.app_channel()
-	.then(function (ws) {
-
-		// Asign the websocket so it can be used outside this scope.
-		websocket = ws;
-
-		// The onmessage gets called when something is being sent from the python script
-		ws.onmessage = function(e) {
-
-			// Parse the data that comes from the 
-			var json = JSON.parse(e.data)
-
-			// Deserialize the variables and store them for convenience
-			const red   = json['r']
-			const green = json['g']
-			const blue  = json['b']
-
-			// Change the background.
-			document.body.style.backgroundColor = `rgb(${red}, ${green}, ${blue})`
-		}
-	})
-</script>
+<script src="/libs/pl.js"></script>
+<script src="./main.js"></script>
 </html>
